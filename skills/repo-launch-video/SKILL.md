@@ -45,6 +45,7 @@ The rules that make it look designed rather than like a deck:
 - **Show the thing doing its job.** Type code with a caret, stream terminal output line by line, highlight the token being discussed, draw the arrow from a call to its result. A checklist of features is the failure case; each feature is a small action on the stage.
 - **Text budget.** Besides code and output, at most about 6 words on screen per beat, set large. No paragraph, no subtitle under every title.
 - **The action fills the frame.** A code or terminal frame takes at least 60% of the frame width; scale a short snippet up rather than leaving it small in a sea of background. A beat's label sits next to the action and arrives with it; never open a beat with a centred heading over an empty ground.
+- **One block per spot.** When one code block or panel replaces another in the same place, either morph it (same frame, the text changes) or let the old one finish leaving before the new one arrives. Two blocks are never drawn on top of each other mid-transition.
 - **Something is always moving**, except two holds: the hook line (≥1.2 s) and the end card (≥1.5 s). No other still frame longer than about 0.6 s.
 - **One look.** Take colours and type from the project (logo, docs site, README badges) if it has them; otherwise one dark or light ground, one accent, one sans, one mono. Code in a real editor or terminal frame at a readable size (≥28 px at 1080p).
 - **The end card** has the name, the install command exactly as the manifest gives it, and the repo URL. Nothing else.
@@ -70,7 +71,3 @@ Deliver:
 3. **Slide pass:** if any still is a centred heading over an empty ground, a bullet list, or a small code box with most of the frame empty, redesign that beat as an action that fills the stage.
 4. **Readability pass:** code and the install command are legible at 50% size; nothing is clipped at the frame edge.
 5. Encode, probe the MP4, and make the GIF. Report the file paths, the duration, and any fact you left out because the repo did not state it.
-
-## Reference
-
-- `references/beats.md`: patterns for the common beats (before→after collapse, typed code, streamed terminal output, call→result arrow, release diff) with frame timings.
