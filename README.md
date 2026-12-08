@@ -25,6 +25,7 @@ The skills run in Claude Code, Cursor, Codex, and 40+ agents. The full agent run
 | Skill | What it does |
 |---|---|
 | [explainer-video](./skills/explainer-video) | Turn one message into a paced, narrated 30–90s short — script → storyboard → scene build → narration/caption sync → edit → polish. |
+| [repo-launch-video](./skills/repo-launch-video) | A 15–30s launch or release video for a software project, made from its own repo: real code, commands and API names on one moving stage, every on-screen fact traced to a file. MP4 + README GIF. |
 | [wrapped-video](./skills/wrapped-video) | Build "Spotify Wrapped"-style recaps: one template × a data table → many personalized 9:16 videos. |
 | [diagram-animation](./skills/diagram-animation) | Reveal diagrams and charts over time — progressive node/edge reveals, flowing connectors, growing bars, count-ups. |
 | [whiteboard-animation](./skills/whiteboard-animation) | Draw-on "VideoScribe"-style explainers — a hand sketches illustrations and handwriting onto a board, stroke by stroke, paced to narration. |
@@ -33,6 +34,7 @@ The skills run in Claude Code, Cursor, Codex, and 40+ agents. The full agent run
 ## When it activates
 
 - You ask to make an explainer, how-it-works, onboarding, or concept video.
+- You ask for a launch, demo or release video for a repo, library, CLI or API.
 - You ask for a year-in-review / wrapped recap, or per-user stat videos from a data table.
 - You ask to animate a diagram, flowchart, architecture, or chart step by step.
 - You ask to sync narration and captions, or batch-render personalized videos.
@@ -41,6 +43,8 @@ The skills run in Claude Code, Cursor, Codex, and 40+ agents. The full agent run
 
 - "Make a 60s explainer video for our release tool — script, storyboard, and build it."
 - "Turn this feature into a short narrated how-it-works video with captions."
+- "Make a launch video for this project."
+- "Make a 20-second video of what's new in v3 from the changelog."
 - "Build a Spotify Wrapped style year-in-review video from this CSV of users."
 - "Animate this architecture diagram so it reveals node by node."
 - "Grow these bars and count up the numbers in a chart that draws on."
@@ -48,6 +52,7 @@ The skills run in Claude Code, Cursor, Codex, and 40+ agents. The full agent run
 ## Skills
 
 - explainer-video
+- repo-launch-video
 - wrapped-video
 - diagram-animation
 - whiteboard-animation
@@ -55,7 +60,7 @@ The skills run in Claude Code, Cursor, Codex, and 40+ agents. The full agent run
 
 ## Topics
 
-`explainer-video` `whiteboard-animation` `isometric-animation` `wrapped-video` `diagram-animation` `year-in-review` `motion-graphics` `claude-skill`
+`explainer-video` `repo-launch-video` `launch-video` `whiteboard-animation` `isometric-animation` `wrapped-video` `diagram-animation` `year-in-review` `motion-graphics` `claude-skill`
 
 ## More packs
 
